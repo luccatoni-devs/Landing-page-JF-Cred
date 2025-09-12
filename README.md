@@ -40,7 +40,7 @@ Siga os passos abaixo para executar o site da JF Cred em sua máquina:
    npm run dev
    ```
 
-5. Abra o navegador e acesse o endereço exibido no terminal (geralmente http://localhost:5173).
+5. Abra o navegador e acesse o endereço exibido no terminal.
 
 ## Como contribuir
 
@@ -48,4 +48,5 @@ Fique à vontade para abrir issues ou enviar pull requests com sugestões de mel
 
 ## Contato
 
-Para dúvidas ou mais informações, entre em contato pelo e-mail: contato@jfcred.com.br
+Para dúvidas ou mais informações, entre em contato pelo e-mail: luccatoni.dev@gmail.com
+
